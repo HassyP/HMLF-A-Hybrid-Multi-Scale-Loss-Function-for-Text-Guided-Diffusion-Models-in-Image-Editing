@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hmlf"
+version = "0.1.0"
+description = "HMLF: A Hybrid Multi-Scale Loss Function for Text-Guided Diffusion Models in Image Editing"
+authors = [
+    {name = "Hasseeb Ahmad Bhutta", email = "hbhutta.mscs23seecs@seecs.edu.pk"},
+    {name = "Muhammad Khuram Shahzad", email = "mkhuram.shahzad@seecs.edu.pk"},
+    {name = "Muhammad Zeeshan", email = "muhammad.zeeshan@seecs.edu.pk"},
+]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["diffusion", "image-editing", "loss-function", "deep-learning", "pytorch"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+dependencies = [
+    "torch>=2.0.0",
+    "torchvision>=0.15.0",
+    "numpy>=1.24.0",
+    "pillow>=9.0.0",
+    "diffusers>=0.21.0",
+    "transformers>=4.30.0",
+    "lpips>=0.1.4",
+]
+
+[project.optional-dependencies]
+eval = [
+    "scipy>=1.10.0",
+    "scikit-image>=0.21.0",
+    "pandas>=2.0.0",
+]
+
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+]
+
+[project.urls]
+"Source" = "https://github.com/HassyP/HMLF-A-Hybrid-Multi-Scale-Loss-Function-for-Text-Guided-Diffusion-Models-in-Image-Editing"
+
+[tool.setuptools.packages.find]
+where = ["src"]
